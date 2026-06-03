@@ -23,7 +23,6 @@ loginForm.addEventListener("submit", (event) => {
   const password = document.getElementById("password").value;
 
   if (email === VALID_EMAIL && password === VALID_PASSWORD) {
-    loginError.hidden = true;
     showDashboard();
   } else {
     loginError.hidden = false;
